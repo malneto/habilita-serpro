@@ -34,7 +34,7 @@
 "id": "CERTIDAO DE REGULARIDADE MUNICIPAL",
 "nome": "Certidão municipal",
 "ordem": "04 - CERTIDÃO DE REGULARIDADE MUNICIPAL",
-"total": 17
+"total": 16
 },
 {
 "abrirPasta": "https://serprodrive.serpro.gov.br/s/rYe4xqS7Tr3xwkS?path=/06%20-%20CERTID%C3%83O%20TRABALHISTA%20%28TST%29",
@@ -1267,36 +1267,6 @@
 },
 "validadeDoc": null,
 "ver": "arquivos/0d98ac845e9d.pdf"
-},
-{
-"abrirPasta": "https://serprodrive.serpro.gov.br/s/rYe4xqS7Tr3xwkS?path=/04%20-%20CERTID%C3%83O%20DE%20REGULARIDADE%20MUNICIPAL/PORTO%20ALEGRE",
-"arquivo": "CERTIDAO MUNICIPAL REGIONAL PORTO ALEGRE-RS.pdf",
-"caminho": "/04 - CERTIDÃO DE REGULARIDADE MUNICIPAL/PORTO ALEGRE/CERTIDAO MUNICIPAL REGIONAL PORTO ALEGRE-RS.pdf",
-"categoria": "CERTIDAO DE REGULARIDADE MUNICIPAL",
-"cidade": "Porto Alegre",
-"download": "https://serprodrive.serpro.gov.br/s/rYe4xqS7Tr3xwkS/download?path=/04%20-%20CERTID%C3%83O%20DE%20REGULARIDADE%20MUNICIPAL/PORTO%20ALEGRE&files=CERTIDAO%20MUNICIPAL%20REGIONAL%20PORTO%20ALEGRE-RS.pdf",
-"etag": "2d16e9d72b8a0f76727ed24ea0deb439",
-"id": "2d456f05da8c",
-"leitura": "texto",
-"miniatura": "miniaturas/2d456f05da8c.webp",
-"modificadoEm": "2026-10-29T10:35:32Z",
-"pasta": "/04 - CERTIDÃO DE REGULARIDADE MUNICIPAL/PORTO ALEGRE",
-"pastas": [
-"04 - CERTIDÃO DE REGULARIDADE MUNICIPAL",
-"PORTO ALEGRE"
-],
-"primeiroVisto": "2026-10-29T19:47:21Z",
-"tamanho": 29822,
-"texto": "PREFEITURA DE PORTO ALEGRE\nSECRETARIA MUNICIPAL DA FAZENDA\nNome: SERVICO FEDERAL DE PROCESSAMENTO DE DADOS SERPRO\nCERTIDÃO GERAL NEGATIVA DE DÉBITOS\n28/11/2026Esta certidão é válida até:\nA autenticidade desta certidão deverá ser verificada no sítio da Secretaria Municipal da Fazenda\n(http://www.portoalegre.rs.gov.br/smf), informando CNPJ: 33.683.111/0011-70 e o código de\nautenticidade 6501C8C48BF6\nO presente documento não certifica inexistência de débitos do Imposto sobre Serviços de Qualquer\nNatureza declarados pelo contribuinte no âmbito do Regime Especial Unificado de Arrecadação de\nTributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples\nNacional. Caso o contribuinte seja ou tenha sido optante pelo Simples Nacional nos últimos 5 (cinco)\nanos, a presente certidão deverá ser complementada por Certidão de Situação Fiscal fornecida pela\nReceita Federal do Brasil.\nRessalvado o direito de a Fazenda Pública Municipal cobrar quaisquer créditos que vierem a ser\napurados, é certificado que, para o contribuinte acima especificado não constam débitos\nvencidos, lançados até 27 de outubro de 2026.\nCNPJ: 33.683.111/0011-70\nCertidão emitida em 29/10/2026 às 07:33:54, conforme Decreto 14.560 e Instruções Normativas SMF\n04/2003 e 07/2024.",
-"tipo": "pdf",
-"titulo": "Certidão Municipal Regional Porto Alegre-RS",
-"uf": "RS",
-"validade": {
-"ate": "2026-11-28",
-"fonte": "tabela de vencimentos"
-},
-"validadeDoc": null,
-"ver": "arquivos/2d456f05da8c.pdf"
 },
 {
 "abrirPasta": "https://serprodrive.serpro.gov.br/s/rYe4xqS7Tr3xwkS?path=/04%20-%20CERTID%C3%83O%20DE%20REGULARIDADE%20MUNICIPAL/PORTO%20VELHO",
@@ -2814,7 +2784,15 @@
 "planilhaDiz": null,
 "titulo": "Certidão Municipal Escritório de Campo Grande-MS",
 "venceu": "2026-11-25"
+},
+{
+"abrirPasta": "https://serprodrive.serpro.gov.br/s/rYe4xqS7Tr3xwkS?path=/04%20-%20CERTID%C3%83O%20DE%20REGULARIDADE%20MUNICIPAL/PORTO%20ALEGRE",
+"categoria": "CERTIDAO DE REGULARIDADE MUNICIPAL",
+"pasta": "/04 - CERTIDÃO DE REGULARIDADE MUNICIPAL/PORTO ALEGRE",
+"planilhaDiz": null,
+"titulo": "Certidão Municipal Regional Porto Alegre-RS",
+"venceu": "2026-11-28"
 }
 ],
-"geradoEm": "2026-11-26T15:17:36Z"
+"geradoEm": "2026-11-29T03:17:35Z"
 }
